@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Isoqov Iskandar | Aloqa</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="brand" href="index.html">
+      <span class="logo"></span>
+      <span>Iskandar Portfolio</span>
+    </a>
+
+    <nav class="navlinks">
+      <a data-nav href="index.html">Bosh sahifa</a>
+      <a data-nav href="about.html">Men haqimda</a>
+      <a data-nav href="contact.html">Aloqa</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="contact-hero">
+    <div class="contact-head card">
+      <h1>Aloqa</h1>
+      <p style="margin-top:10px">
+        Savol yoki taklif bo‘lsa yozing. Forma demo rejimda ishlaydi — “yuborildi” bildirishnomasi chiqadi.
+      </p>
+
+      <div class="contact-chips">
+        <span class="chip">📍 TATU</span>
+        <span class="chip">💻 Dasturiy injenering</span>
+        <span class="chip">⚡ Tez javob</span>
+      </div>
+    </div>
+
+    <div class="contact-grid">
+      <!-- Chap panel -->
+      <aside class="contact-aside">
+        <div class="info-card">
+          <div class="icon">👤</div>
+          <div>
+            <div class="title">Talaba</div>
+            <div class="value">Isoqov Iskandar</div>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div class="icon">🎧</div>
+          <div>
+            <div class="title">Qiziqish</div>
+            <div class="value">Qo‘shiq eshitish</div>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div class="icon">🚶</div>
+          <div>
+            <div class="title">Bo‘sh vaqt</div>
+            <div class="value">Sayr qilish</div>
+          </div>
+        </div>
+
+        <div class="card mini-note">
+          <h2>Maslahat</h2>
+          <p style="margin-top:8px">
+            Xabarni aniq yozing: mavzu + nima kerakligi. Shunda tezroq tushunaman 🙂
+          </p>
+        </div>
+      </aside>
+
+      <!-- O‘ng panel: forma -->
+      <section class="contact-form card">
+        <h2>Xabar yuborish</h2>
+
+        <form id="contactForm" class="pretty-form">
+          <div class="two">
+            <div class="field">
+              <label for="name">Ism</label>
+              <input id="name" name="name" type="text" placeholder="Ismingiz..." />
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="example@mail.com" />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="topic">Mavzu</label>
+            <input id="topic" name="topic" type="text" placeholder="Masalan: Web sayt bo‘yicha savol" />
+          </div>
+
+          <div class="field">
+            <label for="message">Xabar</label>
+            <textarea id="message" name="message" placeholder="Xabaringiz..."></textarea>
+          </div>
+
+          <div class="actions">
+            <button class="btn primary" type="submit">Yuborish</button>
+            <button class="btn" type="reset">Tozalash</button>
+          </div>
+
+          <small>Yuborilgandan so‘ng past o‘ngda bildirishnoma chiqadi.</small>
+        </form>
+      </section>
+    </div>
+  </section>
+</main>
+
+<div id="toast" class="toast"></div>
+
+<footer>
+  <div class="container">
+    © <span id="year"></span> Isoqov Iskandar — TATU
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
